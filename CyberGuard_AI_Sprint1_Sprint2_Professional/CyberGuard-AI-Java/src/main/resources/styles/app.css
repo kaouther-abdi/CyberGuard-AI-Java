@@ -1,0 +1,48 @@
+.root {
+    -fx-font-family: "Segoe UI", "Arial";
+    -fx-font-size: 13px;
+    -fx-background-color: #f3f6fb;
+    -fx-text-fill: #172338;
+}
+.label { -fx-text-fill: #24344d; }
+.button {
+    -fx-background-color: #155eef;
+    -fx-text-fill: white;
+    -fx-font-weight: 700;
+    -fx-background-radius: 9;
+    -fx-padding: 9 16 9 16;
+    -fx-cursor: hand;
+}
+.button:hover { -fx-background-color: #004eeb; }
+.button:disabled { -fx-opacity: .48; }
+.text-area, .text-field, .combo-box, .spinner, .table-view {
+    -fx-background-color: white;
+    -fx-border-color: #dce4ef;
+    -fx-border-radius: 9;
+    -fx-background-radius: 9;
+}
+.text-area { -fx-padding: 5; }
+.text-area .content { -fx-background-color: white; -fx-background-radius: 8; }
+.text-area:focused, .text-field:focused, .combo-box:focused, .spinner:focused {
+    -fx-border-color: #84adff;
+    -fx-effect: dropshadow(gaussian, rgba(21,94,239,.12), 8, 0, 0, 1);
+}
+.tab-pane .tab-header-area .tab-header-background { -fx-background-color: transparent; }
+.tab-pane .tab {
+    -fx-background-color: #e8eef7;
+    -fx-background-radius: 9 9 0 0;
+    -fx-padding: 8 13 8 13;
+}
+.tab-pane .tab:selected { -fx-background-color: white; }
+.tab-pane .tab-label { -fx-text-fill: #42536b; -fx-font-weight: 700; }
+.tab-pane .tab:selected .tab-label { -fx-text-fill: #155eef; }
+.table-view { -fx-border-color: #dce4ef; -fx-background-radius: 10; }
+.table-view .column-header-background { -fx-background-color: #edf2f8; -fx-background-radius: 9 9 0 0; }
+.table-view .column-header, .table-view .filler { -fx-background-color: transparent; -fx-size: 36px; }
+.table-view .column-header .label { -fx-text-fill: #42536b; -fx-font-weight: 700; }
+.table-row-cell { -fx-background-color: white; -fx-border-color: transparent transparent #edf1f6 transparent; -fx-cell-size: 36px; }
+.table-row-cell:odd { -fx-background-color: #fbfcfe; }
+.table-row-cell:selected { -fx-background-color: #e8f0ff; }
+.progress-bar { -fx-accent: #155eef; }
+.progress-bar .track { -fx-background-color: #e5ebf3; -fx-background-radius: 8; }
+.tooltip { -fx-background-color: #172338; -fx-text-fill: white; -fx-background-radius: 6; }
